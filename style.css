@@ -1,0 +1,138 @@
+/* 🌟 FanFeed: Chelsea Styles */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #001489, #005bbb);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- HEADER --- */
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+}
+
+h1 {
+  font-size: 2.2em;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* --- MAIN --- */
+main {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* --- NEWS CONTAINER --- */
+#news-container {
+  background: #ffffff;
+  color: #222;
+  border-radius: 16px;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* --- INDIVIDUAL NEWS ITEMS --- */
+.news-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.news-content {
+  flex: 1;
+  text-align: left;
+}
+
+.news-item a {
+  color: #001489;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.news-item a:hover {
+  color: #005bbb;
+  text-decoration: underline;
+}
+
+.news-item p {
+  margin: 5px 0 0;
+  color: #555;
+}
+
+/* --- FOOTER --- */
+footer {
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.9em;
+  background: rgba(0, 0, 0, 0.2);
+  color: #ddd;
+}
+/* --- VIDEOS --- */
+#videos {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.video-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* --- TWEETS --- */
+#tweets {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.tweets-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.twitter-timeline {
+  width: 300px;
+  height: 500px;
+}

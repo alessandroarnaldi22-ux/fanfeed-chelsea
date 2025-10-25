@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FanFeed: Chelsea</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo-container">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg"
+          alt="Chelsea Logo"
+          class="logo"
+        />
+        <h1>FanFeed: Chelsea</h1>
+      </div>
+    </header>
+
+    <!-- MAIN NEWS SECTION -->
+    <main>
+      <div id="news-container">Loading Chelsea news...</div>
+    </main>
+
+    <!-- YOUTUBE VIDEOS SECTION -->
+    <section id="videos">
+      <h2>🎥 Latest Chelsea FC Videos</h2>
+      <div class="video-container">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube.com/embed/videoseries?list=UCG5qGWdu8nIRZqJ_GgDwQ-w"
+          title="Chelsea FC YouTube Channel"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- TWITTER FEEDS SECTION -->
+    <section id="tweets">
+      <h2>🐦 Latest Tweets</h2>
+      <div class="tweets-container">
+        <blockquote class="twitter-timeline" data-theme="light" data-width="300" data-height="500">
+          <a href="https://twitter.com/FabrizioRomano">Tweets by Fabrizio Romano</a>
+        </blockquote>
+
+        <blockquote class="twitter-timeline" data-theme="light" data-width="300" data-height="500">
+          <a href="https://twitter.com/David_Ornstein">Tweets by David Ornstein</a>
+        </blockquote>
+
+        <blockquote class="twitter-timeline" data-theme="light" data-width="300" data-height="500">
+          <a href="https://twitter.com/Matt_Law_DT">Tweets by Matt Law</a>
+        </blockquote>
+      </div>
+
+      <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Powered by NewsAPI | Created with 💙 by a Chelsea Fan</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
